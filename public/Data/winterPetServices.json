@@ -1,0 +1,74 @@
+[
+  {
+    "serviceId": 1,
+    "serviceName": "Winter Coat Fitting for Dogs",
+    "providerName": "PawCare Studio",
+    "providerEmail": "info@pawcare.com",
+    "price": 25,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Custom coat fitting and stylish winter outfits to keep your dog warm and cozy during cold walks.",
+    "image": "/assets/service1.jpg",
+    "category": "Clothing"
+  },
+  {
+    "serviceId": 2,
+    "serviceName": "Winter Grooming & Paw Treatment",
+    "providerName": "CozyPets Grooming",
+    "providerEmail": "hello@cozypets.com",
+    "price": 30,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Professional grooming with hydrating paw balm and snow-safe shampoo to protect from dryness.",
+    "image": "/assets/service2.jpg",
+    "category": "Grooming"
+  },
+  {
+    "serviceId": 3,
+    "serviceName": "Warm Bedding & Blanket Service",
+    "providerName": "SnuggleTails Care",
+    "providerEmail": "contact@snuggletails.com",
+    "price": 20,
+    "rating": 4.7,
+    "slotsAvailable": 6,
+    "description": "Soft, insulated pet bedding and cozy blankets to ensure your pets stay warm indoors all winter.",
+    "image": "/assets/service3.jpg",
+    "category": "Comfort"
+  },
+  {
+    "serviceId": 4,
+    "serviceName": "Winter Wellness Check-Up",
+    "providerName": "Vet4Pets Clinic",
+    "providerEmail": "care@vet4pets.com",
+    "price": 40,
+    "rating": 4.9,
+    "slotsAvailable": 5,
+    "description": "Seasonal vet consultation focusing on immunity, nutrition, and joint health during cold months.",
+    "image": "/assets/service4.jpg",
+    "category": "Health"
+  },
+  {
+    "serviceId": 5,
+    "serviceName": "Snow Boot Fitting for Cats & Dogs",
+    "providerName": "PetSteps Studio",
+    "providerEmail": "support@petsteps.com",
+    "price": 18,
+    "rating": 4.6,
+    "slotsAvailable": 8,
+    "description": "Durable and comfortable snow boots designed to protect pet paws from ice and cold surfaces.",
+    "image": "/assets/service5.jpg",
+    "category": "Accessories"
+  },
+  {
+    "serviceId": 6,
+    "serviceName": "Winter Nutrition Meal Plan",
+    "providerName": "HealthyPaws Nutrition",
+    "providerEmail": "nutrition@healthypaws.com",
+    "price": 28,
+    "rating": 4.8,
+    "slotsAvailable": 7,
+    "description": "Customized high-calorie meal plans and supplements to boost pet energy during chilly weather.",
+    "image": "/assets/service6.jpg",
+    "category": "Nutrition"
+  }
+]
