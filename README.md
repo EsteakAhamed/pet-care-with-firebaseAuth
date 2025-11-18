@@ -1,7 +1,9 @@
 # Pet Care - Winter Pet Services Platform
 
 ## Overview
-Pet Care is a modern web application designed to provide comprehensive winter care services for pets. The platform offers various specialized services to help pet owners take better care of their animals during the cold season.
+Pet Care is a modern web application designed to provide comprehensive winter care services for pets. The platform offers various specialized services to help pet owners take better care of their animals during the cold season. Built with React and Firebase, this full-stack application delivers a seamless user experience with secure authentication, responsive design, and smooth animations.
+
+**Live Site**: [https://pet-care-by-esteak-ahamed.netlify.app/](https://pet-care-by-esteak-ahamed.netlify.app/)
 
 ## Key Features
 
@@ -66,6 +68,53 @@ src/
    ```bash
    npm run build
    ```
+
+## Available Scripts
+
+- `npm run dev` - Start the development server
+- `npm run build` - Build the application for production
+- `npm run lint` - Run ESLint to check code quality
+- `npm run preview` - Preview the production build locally
+
+## Pages & Routes
+
+- **Home** (`/`) - Landing page with featured services, expert vets, testimonials, and winter care tips
+- **Services** (`/services`) - Complete list of all available pet care services
+- **Service Details** (`/services/:id`) - Detailed information about a specific service
+- **Login** (`/login`) - User authentication page
+- **Register** (`/register`) - User registration page
+- **Forget Password** (`/forget-password`) - Password recovery page
+- **Profile** (`/profile`) - User profile page (Private Route)
+- **Error Page** - 404 error page for invalid routes
+
+## Key Components
+
+- **Header**: Navigation bar with responsive menu
+- **Footer**: Site footer with links and information
+- **Loading**: Loading skeleton/spinner component
+- **PrivateRoute**: Protected routes requiring authentication
+- **AuthProvider**: Context API for managing user authentication state
+
+## Features in Detail
+
+### Authentication
+- Firebase Authentication integration
+- User registration and login
+- Password reset functionality
+- Protected routes for authenticated users
+
+### Services
+- Browse winter pet care services
+- Filter and search capabilities
+- Service details with pricing and ratings
+- Expert veterinarian information
+
+### User Experience
+- Smooth page transitions with loading states
+- Toast notifications for user actions
+- Responsive design for mobile, tablet, and desktop
+- Scroll animations with AOS library
+- Beautiful UI with DaisyUI components
 
 ## Live URL
 https://pet-care-by-esteak-ahamed.netlify.app/
